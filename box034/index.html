@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="/box034/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Box 034 Lava Jato | Estética automotiva em Uberlândia</title>
+<meta name="description" content="Lavagem, higienização, polimento, espelhamento e cristalização em Uberlândia. 10 anos no mercado, nota 5,0 no Google. Segunda a sábado. Orçamento pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0d0f; --panel:#16161a; --panel2:#1d1d22; --ink:#f4f4f5; --muted:#a1a1aa; --line:#2a2a30;
+    --red:#e11d2e; --red-deep:#a3111e; --wa:#1f9d55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+  a{color:inherit}
+  img{display:block;width:100%;height:100%;object-fit:cover}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .demo{background:var(--red-deep);color:#fff;text-align:center;font-size:13px;padding:8px 16px}
+  header{position:sticky;top:0;z-index:10;background:rgba(13,13,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand img{width:46px;height:46px}
+  .brand b{font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+  .brand b span{color:var(--red)}
+  .nav ul{display:flex;gap:28px;list-style:none;font-size:14px}
+  .nav ul a{text-decoration:none;color:var(--muted)}
+  .nav ul a:hover{color:#fff}
+  .nav-actions{display:flex;gap:8px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:10px;font-size:15px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(31,157,85,.3)}
+  .btn.small{padding:10px 16px;font-size:14px}
+  .btn.insta{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+  .btn.insta:hover{box-shadow:0 8px 20px rgba(220,39,67,.35)}
+  .ig-icon{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}
+  .hero{position:relative;min-height:600px;display:flex;align-items:flex-end;overflow:hidden}
+  .hero .bg{position:absolute;top:0;bottom:0;right:0;left:42%}
+  .hero .bg img{object-position:center 40%}
+  .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,15,1) 0%,rgba(13,13,15,.35) 30%,rgba(13,13,15,0) 100%),linear-gradient(0deg,rgba(13,13,15,1) 0%,transparent 35%)}
+  .hero .wrap{position:relative;padding-top:80px;padding-bottom:72px;width:100%}
+  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(22,22,26,.8);padding:6px 14px;border-radius:999px;font-size:13px;color:var(--muted);margin-bottom:22px}
+  .tag b{color:#facc15;letter-spacing:1px}
+  h1{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(46px,7.5vw,88px);line-height:.95;margin-bottom:20px;max-width:640px}
+  h1 em{font-style:normal;color:var(--red)}
+  .lead{font-size:18px;color:#d4d4d8;max-width:500px;margin-bottom:30px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+  .stats div{padding:26px 20px;text-align:center;border-right:1px solid var(--line)}
+  .stats div:last-child{border-right:0}
+  .stats b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:38px;font-weight:800;line-height:1;color:#fff}
+  .stats span{font-size:13px;color:var(--muted)}
+  section{padding:88px 0}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:10px}
+  h2{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(36px,5vw,56px);line-height:1;margin-bottom:16px}
+  .sub{color:var(--muted);max-width:560px}
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+  .svc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 24px;position:relative;overflow:hidden;transition:border-color .2s}
+  .svc:hover{border-color:var(--red)}
+  .svc .n{font-family:"Barlow Condensed",sans-serif;font-size:15px;font-weight:700;color:var(--red);letter-spacing:2px}
+  .svc h3{font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:700;text-transform:uppercase;margin:6px 0 8px}
+  .svc p{font-size:14px;color:var(--muted)}
+  .svc a{display:inline-block;margin-top:16px;font-size:14px;font-weight:600;color:#fff;text-decoration:none;border-bottom:2px solid var(--red)}
+  .band{background:var(--panel)}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .split .ph{border-radius:16px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line)}
+  .checks{list-style:none;margin-top:26px;display:grid;gap:14px}
+  .checks li{display:flex;gap:12px;align-items:flex-start;color:#d4d4d8}
+  .checks li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:6px;background:var(--red);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:1px}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:40px}
+  .gallery figure{aspect-ratio:4/5;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .gallery figure.wide{grid-column:span 2;aspect-ratio:auto}
+  .gallery img{transition:transform .4s}
+  .gallery figure:hover img{transform:scale(1.05)}
+  .ig-cta{display:flex;justify-content:center;margin-top:32px}
+  .reviews{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+  .rv{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:28px}
+  .rv .s{color:#facc15;letter-spacing:2px;margin-bottom:12px}
+  .rv p{font-size:18px;line-height:1.5;margin-bottom:14px}
+  .rv small{color:var(--muted);font-size:13px}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+  .info{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:30px}
+  .info dl{display:grid;grid-template-columns:100px 1fr;gap:14px 16px;font-size:15px}
+  .info dt{color:var(--muted)}
+  .map{border-radius:14px;overflow:hidden;border:1px solid var(--line);min-height:340px;background:var(--panel)}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:grayscale(.3)}
+  .final{text-align:center;background:linear-gradient(135deg,var(--red-deep),var(--red));border-radius:20px;padding:64px 24px}
+  .final h2{color:#fff}
+  .final p{color:#fde2e4;margin:0 auto 28px;max-width:460px}
+  .final .cta-row{justify-content:center}
+  footer{padding:40px 0;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+  .float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:20}
+  .float svg{width:30px;height:30px;fill:#fff}
+  @media (max-width:860px){
+    .nav ul{display:none}
+    .brand b{font-size:20px}
+    .hero{min-height:560px}
+    .hero .bg{left:0}
+    .hero .bg::after{background:linear-gradient(0deg,rgba(13,13,15,1) 15%,rgba(13,13,15,.75) 60%,rgba(13,13,15,.4) 100%)}
+    .stats{grid-template-columns:1fr 1fr}
+    .stats div:nth-child(2){border-right:0}
+    .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .services{grid-template-columns:1fr 1fr}
+    .split,.visit,.reviews{grid-template-columns:1fr;gap:28px}
+    .gallery{grid-template-columns:1fr 1fr}
+    section{padding:60px 0}
+  }
+  @media (max-width:480px){.wrap{padding:0 16px}.services{grid-template-columns:1fr}.brand b{display:none}.info dl{grid-template-columns:86px 1fr}}
+</style>
+</head>
+<body>
+
+<div class="demo">Prévia criada para o Box 034 Lava Jato — textos, preços e fotos podem ser ajustados</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand"><img src="img/logo.png" alt="Logo Box 034"><b>Box <span>034</span></b></a>
+    <ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#trabalhos">Trabalhos</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#visite">Como chegar</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="ig-icon" href="https://www.instagram.com/lavajato_box034/" target="_blank" rel="noopener" aria-label="Instagram @lavajato_box034"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+      <a class="btn small" href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Box%20034%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="bg"><img src="img/bmw-preto.jpg" alt="BMW preta após lavagem na Box 034"></div>
+    <div class="wrap">
+      <div class="tag"><b>★★★★★</b> 5,0 no Google · 10 anos no mercado</div>
+      <h1>Seu carro com cara de <em>zero km.</em></h1>
+      <p class="lead">Lavagem, higienização, polimento, espelhamento e cristalização em Uberlândia. Cuidado de estética automotiva para o carro do dia a dia e para o seu xodó.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Box%20034%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+        <a class="btn insta" href="https://www.instagram.com/lavajato_box034/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg> @lavajato_box034</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div><b>10 anos</b><span>no mercado</span></div>
+    <div><b>5,0</b><span>nota no Google</span></div>
+    <div><b>Seg a sáb</b><span>8h às 18h</span></div>
+    <div><b>Floriano</b><span>Av. Floriano Peixoto, 3586</span></div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <p class="eyebrow">Serviços</p>
+      <h2>Do básico ao brilho de vitrine</h2>
+      <p class="sub">Escolha o serviço e chame no WhatsApp para saber o valor para o seu carro.</p>
+      <div class="services">
+        <div class="svc"><span class="n">01</span><h3>Lavagem simples</h3><p>A lavagem do dia a dia, por fora e por dentro, com capricho.</p><a href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20lavagem%20simples." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><span class="n">02</span><h3>Lavagem completa</h3><p>Limpeza detalhada da carroceria, rodas, vidros e interior.</p><a href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20lavagem%20completa." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><span class="n">03</span><h3>Higienização</h3><p>Bancos, carpetes e teto limpos, com higienização por ozônio contra odores.</p><a href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20higieniza%C3%A7%C3%A3o." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><span class="n">04</span><h3>Polimento</h3><p>Remove riscos leves e devolve o brilho da pintura e dos faróis.</p><a href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20do%20polimento." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><span class="n">05</span><h3>Espelhamento e cristalização</h3><p>Brilho profundo e proteção para a pintura durar mais.</p><a href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20do%20espelhamento%20e%20cristaliza%C3%A7%C3%A3o." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><span class="n">06</span><h3>Lavagem de motor</h3><p>Motor limpo e cuidado, com os produtos certos para cada parte.</p><a href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20lavagem%20de%20motor." target="_blank" rel="noopener">Ver valor →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <div class="ph"><img src="img/interior-couro.jpg" alt="Interior de couro higienizado" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">Por que a Box 034</p>
+        <h2>Cuidado de quem entende de carro</h2>
+        <p class="sub">Há 10 anos cuidando dos carros de Uberlândia, do popular ao importado. Quem confia o carro à equipe do Luiz sabe que ele volta impecável.</p>
+        <ul class="checks">
+          <li>Carro cheiroso e com limpeza de carro novo</li>
+          <li>Equipe atenciosa, que explica o que vai ser feito</li>
+          <li>Experiência com carros de alto padrão</li>
+          <li>Atendimento de segunda a sábado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabalhos">
+    <div class="wrap">
+      <p class="eyebrow">Trabalhos</p>
+      <h2>Saiu da Box 034</h2>
+      <div class="gallery">
+        <figure class="wide"><img src="img/porsche-aberto.jpg" alt="Porsche em estética automotiva" loading="lazy"></figure>
+        <figure><img src="img/porsche-branco.jpg" alt="Porsche branco" loading="lazy"></figure>
+        <figure><img src="img/mercedes-branco.jpg" alt="Mercedes branca" loading="lazy"></figure>
+        <figure><img src="img/farol-polimento.jpg" alt="Polimento de farol" loading="lazy"></figure>
+        <figure><img src="img/omoda.jpg" alt="Omoda preto" loading="lazy"></figure>
+        <figure><img src="img/classico-vermelho.jpg" alt="Clássico vermelho" loading="lazy"></figure>
+        <figure><img src="img/picape-preta.jpg" alt="Picape preta" loading="lazy"></figure>
+      </div>
+      <div class="ig-cta"><a class="btn insta" href="https://www.instagram.com/lavajato_box034/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg> Veja mais no Instagram</a></div>
+    </div>
+  </section>
+
+  <section id="avaliacoes" class="band">
+    <div class="wrap">
+      <p class="eyebrow">Avaliações</p>
+      <h2>Nota 5,0 no Google</h2>
+      <div class="reviews">
+        <div class="rv"><div class="s">★★★★★</div><p>“São muito atenciosos e o serviço maravilhoso. Deixa o carro cheiroso e a limpeza como se fosse carro novo.”</p><small>Cliente · Google</small></div>
+        <div class="rv"><div class="s">★★★★★</div><p>“O Luiz e a sua equipe são os caras, serviço de primeira.”</p><small>Cliente · Google</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visite">
+    <div class="wrap visit">
+      <div>
+        <p class="eyebrow">Visite</p>
+        <h2>Na Floriano Peixoto</h2>
+        <div class="info">
+          <dl>
+            <dt>Endereço</dt><dd>Av. Floriano Peixoto, 3586 — Brasil, Uberlândia/MG</dd>
+            <dt>Horário</dt><dd>Segunda a sábado, 8h às 18h</dd>
+            <dt>WhatsApp</dt><dd><a href="https://wa.me/5534998920412" target="_blank" rel="noopener">(34) 99892-0412</a></dd>
+            <dt>Instagram</dt><dd><a href="https://www.instagram.com/lavajato_box034/" target="_blank" rel="noopener">@lavajato_box034</a></dd>
+          </dl>
+        </div>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" title="Mapa da Box 034" src="https://maps.google.com/maps?q=-18.8959376,-48.2591645&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="final">
+        <h2>Bora deixar seu carro brilhando?</h2>
+        <p>Mande uma foto do carro no WhatsApp e receba o orçamento na hora.</p>
+        <div class="cta-row">
+          <a class="btn" style="background:#fff;color:#a3111e" href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Box%20034%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
+          <a class="btn insta" href="https://www.instagram.com/lavajato_box034/" target="_blank" rel="noopener">@lavajato_box034</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Box 034 Lava Jato · Estética automotiva · Uberlândia/MG · <a href="https://www.instagram.com/lavajato_box034/" target="_blank" rel="noopener">Instagram @lavajato_box034</a> · <a href="https://wa.me/5534998920412" target="_blank" rel="noopener">WhatsApp (34) 99892-0412</a></footer>
+
+<a class="float" href="https://wa.me/5534998920412?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Box%20034%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.9-1.8-6 0-5.9 4.9-10.7 11-10.7s11 4.8 11 10.7-4.9 10.8-11 10.8zm6-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+</body>
+</html>
