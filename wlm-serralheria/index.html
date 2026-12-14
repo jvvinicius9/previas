@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="/wlm-serralheria/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WLM Serralheria | Portões, coberturas e estruturas metálicas em Uberlândia</title>
+<meta name="description" content="Serralheria em Uberlândia: coberturas, varandas, barracões, portões e estruturas metálicas sob medida. Orçamento no local, pontualidade e acabamento fino. Nota 5,0 no Google.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f3f1; --card:#ffffff; --ink:#1a1b1e; --muted:#62646b; --line:#e2e0dc;
+    --steel:#24262b; --steel2:#2f3238; --orange:#f26b1d; --orange-deep:#c9520f; --wa:#1f9d55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .demo{background:var(--orange-deep);color:#fff;text-align:center;font-size:13px;padding:8px 16px}
+  header{position:sticky;top:0;z-index:10;background:var(--steel);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Oswald,sans-serif;font-weight:700;font-size:22px;letter-spacing:1px;text-transform:uppercase}
+  .logo .mk{width:38px;height:38px;border:2px solid var(--orange);display:grid;place-items:center;font-size:13px;color:var(--orange);letter-spacing:0}
+  .logo small{font-weight:500;color:#b9bcc4;font-size:14px;letter-spacing:2px}
+  .nav ul{display:flex;gap:28px;list-style:none;font-size:14px}
+  .nav ul a{text-decoration:none;color:#b9bcc4}
+  .nav ul a:hover{color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px;font-size:15px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(31,157,85,.3)}
+  .btn.small{padding:10px 16px;font-size:14px}
+  .btn.ghost{background:transparent;border:1px solid #4a4e57;color:#fff}
+  .hero{background:var(--steel);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:40px 40px}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid #3d4048;padding:6px 14px;border-radius:999px;font-size:13px;color:#c9ccd3;margin-bottom:22px}
+  .tag b{color:#facc15;letter-spacing:1px}
+  h1{font-family:Oswald,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(42px,6.2vw,72px);line-height:1.02;margin-bottom:20px}
+  h1 em{font-style:normal;color:var(--orange)}
+  .lead{font-size:18px;color:#c9ccd3;max-width:500px;margin-bottom:30px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .art{aspect-ratio:1/1;background:var(--steel2);border:1px solid #3d4048;border-radius:8px;position:relative;overflow:hidden}
+  .art svg{position:absolute;inset:0;width:100%;height:100%}
+  .art .chip{position:absolute;left:16px;bottom:16px;background:#fff;color:var(--ink);border-radius:6px;padding:10px 14px;font-size:13px}
+  .art .chip b{display:block;font-size:14px}
+  .spark{animation:sp 1.6s ease-in-out infinite;transform-origin:center}
+  @keyframes sp{0%,100%{opacity:.2}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.spark{animation:none;opacity:.8}}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-bottom:1px solid var(--line)}
+  .facts div{padding:24px 18px;border-right:1px solid var(--line)}
+  .facts div:last-child{border-right:0}
+  .facts b{display:block;font-family:Oswald,sans-serif;font-size:22px;font-weight:600;text-transform:uppercase}
+  .facts span{font-size:13px;color:var(--muted)}
+  section{padding:84px 0}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--orange-deep);font-weight:700;margin-bottom:10px}
+  h2{font-family:Oswald,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(32px,4.6vw,48px);line-height:1.05;margin-bottom:16px}
+  .sub{color:var(--muted);max-width:580px}
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+  .svc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:6px;padding:26px 22px;display:flex;flex-direction:column}
+  .svc .ic{width:48px;height:48px;margin-bottom:16px}
+  .svc h3{font-family:Oswald,sans-serif;font-size:21px;font-weight:600;text-transform:uppercase;margin-bottom:8px}
+  .svc p{font-size:14px;color:var(--muted);flex:1}
+  .svc a{margin-top:16px;font-size:14px;font-weight:700;color:var(--orange-deep);text-decoration:none}
+  .dark{background:var(--steel);color:#fff}
+  .dark .sub{color:#b9bcc4}
+  .dark .eyebrow{color:var(--orange)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;counter-reset:s}
+  .step{border:1px solid #3d4048;border-radius:6px;padding:24px;position:relative}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:Oswald,sans-serif;font-size:34px;font-weight:700;color:var(--orange);display:block;margin-bottom:8px}
+  .step h3{font-family:Oswald,sans-serif;font-size:19px;font-weight:600;text-transform:uppercase;margin-bottom:6px}
+  .step p{font-size:14px;color:#b9bcc4}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .rv{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px}
+  .rv .s{color:#e0a100;letter-spacing:2px;margin-bottom:12px}
+  .rv p{font-size:16px;line-height:1.55;margin-bottom:14px}
+  .rv small{color:var(--muted);font-size:13px}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+  .info{background:#fff;border:1px solid var(--line);border-radius:6px;padding:30px}
+  .info dl{display:grid;grid-template-columns:100px 1fr;gap:14px 16px;font-size:15px}
+  .info dt{color:var(--muted)}
+  .map{border-radius:6px;overflow:hidden;border:1px solid var(--line);min-height:340px;background:#e9e7e3}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+  .final{text-align:center;background:var(--orange);color:#fff;border-radius:8px;padding:60px 24px}
+  .final p{color:#ffe6d6;margin:0 auto 26px;max-width:460px}
+  .final .cta-row{justify-content:center}
+  footer{padding:40px 0;text-align:center;font-size:13px;color:var(--muted)}
+  .float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:20}
+  .float svg{width:30px;height:30px;fill:#fff}
+  @media (max-width:860px){
+    .nav ul{display:none}
+    .hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:48px;gap:32px}
+    .art{aspect-ratio:4/3}
+    .facts{grid-template-columns:1fr 1fr}
+    .facts div:nth-child(2){border-right:0}
+    .facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .services,.steps{grid-template-columns:1fr 1fr}
+    .reviews,.visit{grid-template-columns:1fr}
+    section{padding:56px 0}
+  }
+  @media (max-width:480px){.wrap{padding:0 16px}.services,.steps{grid-template-columns:1fr}.logo small{display:none}.info dl{grid-template-columns:86px 1fr}}
+</style>
+</head>
+<body>
+
+<div class="demo">Prévia criada para a WLM Serralheria — textos, preços e fotos podem ser ajustados</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="mk">WLM</span>WLM <small>Serralheria</small></a>
+    <ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#como">Como trabalhamos</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#visite">Contato</a></li>
+    </ul>
+    <a class="btn small" href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Vi%20o%20site%20da%20WLM%20Serralheria%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <div class="tag"><b>★★★★★</b> 5,0 no Google</div>
+        <h1>Serralheria com <em>palavra cumprida.</em></h1>
+        <p class="lead">Coberturas, varandas, barracões, portões e estruturas metálicas sob medida em Uberlândia. A gente vai até você para tirar as medidas e cumpre o prazo combinado.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Vi%20o%20site%20da%20WLM%20Serralheria%20e%20quero%20agendar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Agendar orçamento no WhatsApp</a>
+          <a class="btn ghost" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+      <div class="art" role="img" aria-label="Ilustração de estrutura metálica de cobertura">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g stroke="#8a8f99" stroke-width="10" stroke-linecap="square" fill="none">
+            <path d="M60 330V170M340 330V170"/>
+            <path d="M40 180L200 90l160 90"/>
+          </g>
+          <g stroke="#5d626c" stroke-width="5" fill="none">
+            <path d="M60 180L200 100 340 180"/>
+            <path d="M90 163l30 0M120 146l0 34M160 124l0 56M200 100v80M240 124v56M280 146v34M60 180h280"/>
+            <path d="M90 163L120 180M120 146l40 34M160 124l40 56M240 124l-40 56M280 146l-40 34M310 163l-30 17"/>
+          </g>
+          <g stroke="#8a8f99" stroke-width="6" fill="none">
+            <path d="M100 330V240h200v90"/>
+            <path d="M125 240v90M150 240v90M175 240v90M200 240v90M225 240v90M250 240v90M275 240v90"/>
+          </g>
+          <path d="M30 332h340" stroke="#3d4048" stroke-width="4"/>
+          <g class="spark">
+            <circle cx="200" cy="100" r="7" fill="#ffd28a"/>
+            <g stroke="#f26b1d" stroke-width="3" stroke-linecap="round"><path d="M200 84v-16M214 92l12-10M186 92l-12-10M216 106l16 6M184 106l-16 6M206 116l6 14M194 116l-6 14"/></g>
+          </g>
+        </svg>
+        <div class="chip"><b>Sob medida</b>Do projeto à instalação</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div><b>Nota 5,0</b><span>no Google</span></div>
+    <div><b>Orçamento no local</b><span>a gente vai medir</span></div>
+    <div><b>Pontualidade</b><span>prazo cumprido</span></div>
+    <div><b>Aclimação</b><span>Uberlândia/MG</span></div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <p class="eyebrow">Serviços</p>
+      <h2>O que a gente faz</h2>
+      <p class="sub">Trabalho em ferro e metalon sob medida, para casa, comércio e obra.</p>
+      <div class="services">
+        <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#f26b1d" stroke-width="3" stroke-linejoin="round"><path d="M4 22L24 10l20 12"/><path d="M10 22v18M38 22v18M6 40h36"/></svg><h3>Coberturas e varandas</h3><p>Estruturas para varanda, garagem e área gourmet, com acabamento fino.</p><a href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20cobertura%20ou%20varanda." target="_blank" rel="noopener">Pedir orçamento →</a></div>
+        <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#f26b1d" stroke-width="3" stroke-linejoin="round"><path d="M6 40V18l18-10 18 10v22z"/><path d="M18 40V26h12v14"/></svg><h3>Barracões e estruturas</h3><p>Barracões e estruturas metálicas feitos com rapidez e segurança.</p><a href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20barrac%C3%A3o%20ou%20estrutura%20met%C3%A1lica." target="_blank" rel="noopener">Pedir orçamento →</a></div>
+        <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#f26b1d" stroke-width="3" stroke-linejoin="round"><path d="M6 42V12h36v30"/><path d="M14 12v30M22 12v30M30 12v30M38 12v30"/></svg><h3>Portões e grades</h3><p>Portões, grades e gradis para deixar sua casa mais bonita e segura.</p><a href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20port%C3%A3o%20ou%20grade." target="_blank" rel="noopener">Pedir orçamento →</a></div>
+        <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#f26b1d" stroke-width="3" stroke-linejoin="round"><path d="M10 38l14-14M24 24l6-6 8 8-6 6zM30 18l4-4"/><path d="M8 12l4 4M14 8l2 5M8 18l5 1"/></svg><h3>Projetos sob medida</h3><p>Tem uma ideia? A gente mede, propõe e executa do seu jeito.</p><a href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Tenho%20um%20projeto%20sob%20medida%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como" class="dark">
+    <div class="wrap">
+      <p class="eyebrow">Como trabalhamos</p>
+      <h2>Do orçamento à entrega</h2>
+      <p class="sub">Enquanto muita empresa pede para o cliente mandar as medidas, a gente vai até o local.</p>
+      <div class="steps">
+        <div class="step"><h3>Você chama</h3><p>Conte pelo WhatsApp o que precisa.</p></div>
+        <div class="step"><h3>A gente mede</h3><p>Vamos até o local para tirar as medidas certas.</p></div>
+        <div class="step"><h3>Preço justo</h3><p>Orçamento claro, sem surpresa.</p></div>
+        <div class="step"><h3>Entrega no prazo</h3><p>Agendamentos cumpridos e obra organizada.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="avaliacoes">
+    <div class="wrap">
+      <p class="eyebrow">Avaliações</p>
+      <h2>Nota 5,0 no Google</h2>
+      <div class="reviews">
+        <div class="rv"><div class="s">★★★★★</div><p>“Washington veio fazer o orçamento enquanto várias empresas pediam as medidas… o preço foi justo e a pontualidade de primeira. Ficou ótima minha varanda.”</p><small>Cliente · Google</small></div>
+        <div class="rv"><div class="s">★★★★★</div><p>“Empresa super de confiança, fizeram meu barracão muito rápido, ficou perfeito. O proprietário é super educado.”</p><small>Cliente · Google</small></div>
+        <div class="rv"><div class="s">★★★★★</div><p>“Serviço de extrema competência e qualidade, acabamento fino, serviço ágil… se tivesse como dar mais estrelas eu daria.”</p><small>Cliente · Google</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visite" style="padding-top:0">
+    <div class="wrap visit">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2>Fale com a WLM</h2>
+        <div class="info">
+          <dl>
+            <dt>Endereço</dt><dd>R. Firmino Grama, 130 — Aclimação, Uberlândia/MG</dd>
+            <dt>Seg a sex</dt><dd>7h30 às 17h30</dd>
+            <dt>Sábado</dt><dd>7h30 às 12h</dd>
+            <dt>WhatsApp</dt><dd><a href="https://wa.me/5534998752650" target="_blank" rel="noopener">(34) 99875-2650</a></dd>
+          </dl>
+        </div>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" title="Mapa da WLM Serralheria" src="https://maps.google.com/maps?q=-18.881992,-48.2336767&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="final">
+        <h2>Vamos tirar seu projeto do papel?</h2>
+        <p>Chame no WhatsApp e agende a visita para o orçamento.</p>
+        <div class="cta-row"><a class="btn" style="background:#fff;color:#c9520f" href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Vi%20o%20site%20da%20WLM%20Serralheria%20e%20quero%20agendar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Agendar orçamento</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>WLM Serralheria · Aclimação · Uberlândia/MG · <a href="https://wa.me/5534998752650" target="_blank" rel="noopener">WhatsApp (34) 99875-2650</a></footer>
+
+<a class="float" href="https://wa.me/5534998752650?text=Ol%C3%A1!%20Vi%20o%20site%20da%20WLM%20Serralheria%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.9-1.8-6 0-5.9 4.9-10.7 11-10.7s11 4.8 11 10.7-4.9 10.8-11 10.8zm6-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+</body>
+</html>
