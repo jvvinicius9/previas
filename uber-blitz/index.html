@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="/uber-blitz/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uber Blitz Lava Jato | Lavagem com busca e entrega em Uberlândia</title>
+<meta name="description" content="Lava jato com busca e entrega do seu carro no bairro Nossa Senhora Aparecida, Uberlândia. Nota 4,9 no Google. Segunda a sábado. Agende pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f7f4; --card:#ffffff; --ink:#141414; --muted:#5f5f5a; --line:#e6e5df;
+    --navy:#141414; --blue:#141414; --sky:#fff6c2; --yellow:#ffd000; --wa:#1f9d55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .demo{background:var(--navy);color:#fff3b0;text-align:center;font-size:13px;padding:8px 16px}
+  header{position:sticky;top:0;z-index:10;background:rgba(245,248,252,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Archivo,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.3px}
+  .logo i{font-style:normal;background:var(--yellow);padding:0 6px;border-radius:6px}
+  .logo .mk{width:36px;height:36px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+  .nav ul{display:flex;gap:28px;list-style:none;font-size:14px}
+  .nav ul a{text-decoration:none;color:var(--muted)}
+  .nav ul a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:12px;font-size:15px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(31,157,85,.25)}
+  .btn.small{padding:10px 16px;font-size:14px}
+  .btn.insta{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+  .btn.insta:hover{box-shadow:0 8px 20px rgba(220,39,67,.3)}
+  .nav-actions{display:flex;gap:8px;align-items:center}
+  .ig-icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}
+  .final .cta-row{justify-content:center}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .hero{padding:56px 0 72px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:13px;color:var(--muted);margin-bottom:22px}
+  .tag b{color:#f5a400;letter-spacing:1px}
+  h1{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(42px,6.2vw,72px);line-height:1;letter-spacing:-1.5px;margin-bottom:20px}
+  h1 em{color:var(--ink);background:var(--yellow);padding:0 .12em;border-radius:6px;font-style:normal}
+  .lead{font-size:18px;color:var(--muted);max-width:480px;margin-bottom:30px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .art{background:linear-gradient(160deg,#141414,#2b2b2b);border-radius:28px;aspect-ratio:1/1;position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+  .art svg{position:absolute;inset:0;width:100%;height:100%}
+  .art .chip{position:absolute;background:#fff;border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:0 10px 24px rgba(11,27,51,.2)}
+  .art .chip b{display:block;font-size:14px}
+  .art .c1{left:18px;top:18px}
+  .art .c2{right:18px;bottom:18px}
+  .perks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .perk{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;gap:12px;align-items:center}
+  .perk .ic{flex:none;width:40px;height:40px;border-radius:10px;background:var(--sky);display:grid;place-items:center;font-size:18px}
+  .perk b{display:block;font-size:15px}
+  .perk span{font-size:13px;color:var(--muted)}
+  section{padding:84px 0}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#a07f00;font-weight:700;margin-bottom:10px}
+  h2{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-1px;margin-bottom:16px}
+  .sub{color:var(--muted);max-width:560px}
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 22px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+  .svc:hover{border-color:var(--blue);transform:translateY(-2px)}
+  .svc .ic{width:48px;height:48px;border-radius:12px;background:var(--sky);display:grid;place-items:center;margin-bottom:18px}
+  .svc h3{font-family:Archivo,sans-serif;font-size:20px;font-weight:800;margin-bottom:8px}
+  .svc p{font-size:14px;color:var(--muted);flex:1}
+  .svc a{margin-top:16px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--yellow);align-self:flex-start}
+  .dark{background:var(--navy);color:#fff}
+  .dark .sub{color:#bdbdb5}
+  .dark .eyebrow{color:var(--yellow)}
+  .final .btn{background:var(--yellow)!important;color:#141414!important}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+  .step{border:1px solid #2e2e2e;border-radius:18px;padding:26px}
+  .step .n{width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--navy);font-family:Archivo,sans-serif;font-weight:800;display:grid;place-items:center;margin-bottom:16px}
+  .step h3{font-family:Archivo,sans-serif;font-size:20px;margin-bottom:6px}
+  .step p{color:#bdbdb5;font-size:15px}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .rv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+  .rv .s{color:#f5a400;letter-spacing:2px;margin-bottom:12px}
+  .rv p{font-size:16px;line-height:1.55;margin-bottom:14px}
+  .rv small{color:var(--muted);font-size:13px}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+  .info{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}
+  .info dl{display:grid;grid-template-columns:100px 1fr;gap:14px 16px;font-size:15px}
+  .info dt{color:var(--muted)}
+  .map{border-radius:18px;overflow:hidden;border:1px solid var(--line);min-height:340px;background:var(--sky)}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+  .final{text-align:center;background:linear-gradient(135deg,#141414,#2b2b2b);color:#fff;border-radius:28px;padding:64px 24px}
+  .final p{color:#e8e8e2;margin:0 auto 28px;max-width:440px}
+  footer{padding:40px 0;text-align:center;font-size:13px;color:var(--muted)}
+  .float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2);z-index:20}
+  .float svg{width:30px;height:30px;fill:#fff}
+  .drop{animation:fall 2.4s linear infinite}
+  @keyframes fall{0%{transform:translateY(-20px);opacity:0}15%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+  @media (prefers-reduced-motion:reduce){.drop{animation:none}}
+  @media (max-width:860px){
+    .nav ul{display:none}
+    .hero{grid-template-columns:1fr;padding:32px 0 48px;gap:32px}
+    .art{aspect-ratio:4/3}
+    .perks{grid-template-columns:1fr 1fr}
+    .services{grid-template-columns:1fr 1fr}
+    .steps,.reviews,.visit{grid-template-columns:1fr}
+    section{padding:56px 0}
+  }
+  @media (max-width:480px){.wrap{padding:0 16px}.services,.perks{grid-template-columns:1fr}.info dl{grid-template-columns:86px 1fr}}
+</style>
+</head>
+<body>
+
+<div class="demo">Prévia criada para o Uber Blitz Lava Jato — textos, preços e fotos podem ser ajustados</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="mk" style="background:#ffd000"><svg width="20" height="20" viewBox="0 0 24 24" fill="#141414" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></span>Uber <i>Blitz</i></a>
+    <ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#visite">Como chegar</a></li>
+    </ul>
+    <div class="nav-actions">
+    <a class="btn small" href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Uber%20Blitz%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="tag"><b>★★★★★</b> 4,9 no Google · busca e entrega</div>
+      <h1>A gente busca, lava e <em>devolve.</em></h1>
+      <p class="lead">Não tem tempo de levar o carro? A Uber Blitz busca e entrega o seu veículo nas proximidades. Lavagem caprichada sem você sair da sua rotina.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Uber%20Blitz%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Agendar busca no WhatsApp</a>
+        <a class="btn ghost" href="#como">Como funciona</a>
+      </div>
+    </div>
+    <div class="art" role="img" aria-label="Ilustração de carro sendo lavado" style="background:linear-gradient(160deg,#2b2b2b,#0f0f0f)">
+      <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle cx="320" cy="70" r="120" fill="#fff" opacity=".07"/>
+        <circle cx="60" cy="360" r="140" fill="#fff" opacity=".06"/>
+        <g fill="#fff3b0" opacity=".9">
+          <path class="drop" style="animation-delay:0s" d="M110 90c0 0-8 10-8 15a8 8 0 0 0 16 0c0-5-8-15-8-15z"/>
+          <path class="drop" style="animation-delay:.6s" d="M170 70c0 0-7 9-7 13a7 7 0 0 0 14 0c0-4-7-13-7-13z"/>
+          <path class="drop" style="animation-delay:1.2s" d="M240 85c0 0-8 10-8 15a8 8 0 0 0 16 0c0-5-8-15-8-15z"/>
+          <path class="drop" style="animation-delay:1.8s" d="M300 75c0 0-7 9-7 13a7 7 0 0 0 14 0c0-4-7-13-7-13z"/>
+        </g>
+        <ellipse cx="200" cy="300" rx="150" ry="14" fill="#000" opacity=".45"/>
+        <path d="M70 262c0-22 10-34 30-38l34-6 36-36c8-8 18-12 30-12h70c14 0 24 6 32 16l24 32 30 6c18 4 26 16 26 34v14c0 8-6 14-14 14H84c-8 0-14-6-14-14z" fill="#fff"/>
+        <path d="M178 186h46c8 0 14 3 19 9l19 25h-112l18-23c3-7 6-11 10-11z" fill="#ffe680"/>
+        <path d="M200 186v34" stroke="#fff" stroke-width="6"/>
+        <rect x="300" y="240" width="26" height="10" rx="5" fill="#ffd000"/>
+        <rect x="76" y="244" width="20" height="8" rx="4" fill="#ff8a8a"/>
+        <circle cx="130" cy="290" r="26" fill="#0b1b33"/><circle cx="130" cy="290" r="11" fill="#cfd8e6"/>
+        <circle cx="282" cy="290" r="26" fill="#0b1b33"/><circle cx="282" cy="290" r="11" fill="#cfd8e6"/>
+        <g fill="#fff"><circle cx="330" cy="200" r="7" opacity=".8"/><circle cx="348" cy="180" r="4" opacity=".7"/><circle cx="90" cy="200" r="5" opacity=".7"/><circle cx="74" cy="182" r="3" opacity=".6"/></g>
+        <path d="M262 120l-34 46h22l-6 34 34-46h-22z" fill="#ffd000" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+      </svg>
+      <div class="chip c1"><b>Busca e entrega</b>Nas proximidades</div>
+      <div class="chip c2"><b>Seg a sáb</b>8h30 às 18h</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="perks">
+      <div class="perk"><div class="ic">🚗</div><div><b>Busca e entrega</b><span>do seu veículo</span></div></div>
+      <div class="perk"><div class="ic">⭐</div><div><b>Nota 4,9</b><span>no Google</span></div></div>
+      <div class="perk"><div class="ic">🕗</div><div><b>Seg a sáb</b><span>8h30 às 18h</span></div></div>
+      <div class="perk"><div class="ic">📍</div><div><b>N. Sra. Aparecida</b><span>R. Artur Gonçalves Dias</span></div></div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <p class="eyebrow">Serviços</p>
+      <h2>Escolha o serviço</h2>
+      <p class="sub">Toque em "Ver valor" e receba o preço para o seu veículo no WhatsApp.</p>
+      <div class="services">
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s-5 6-5 9.5a5 5 0 0 0 10 0C17 9 12 3 12 3z"/></svg></div><h3>Lavagem simples</h3><p>A lavagem do dia a dia, rápida e bem feita.</p><a href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20lavagem%20simples." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l1.5-5h9L18 17M8 12l1.5-4h5L16 12"/><circle cx="8" cy="18" r="1.5"/><circle cx="16" cy="18" r="1.5"/></svg></div><h3>Lavagem completa</h3><p>Por fora e por dentro, com cuidado em cada detalhe.</p><a href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20lavagem%20completa." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div><h3>Busca e entrega</h3><p>A gente busca o carro perto de você e devolve limpinho.</p><a href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Quero%20agendar%20uma%20lavagem%20com%20busca%20e%20entrega." target="_blank" rel="noopener">Ver valor →</a></div>
+        <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></div><h3>Cuidado extra</h3><p>Precisa de algo a mais? Conte o que o seu carro precisa.</p><a href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Quero%20saber%20quais%20outros%20servi%C3%A7os%20voc%C3%AAs%20fazem." target="_blank" rel="noopener">Ver valor →</a></div>
+      </div>
+  </section>
+
+  <section id="como" class="dark">
+    <div class="wrap">
+      <p class="eyebrow">Como funciona</p>
+      <h2>Simples assim</h2>
+      <p class="sub">Você segue sua rotina e o carro volta limpo.</p>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Chame no WhatsApp</h3><p>Diga o serviço e onde o carro está.</p></div>
+        <div class="step"><div class="n">2</div><h3>A gente busca</h3><p>Buscamos o veículo nas proximidades, no horário combinado.</p></div>
+        <div class="step"><div class="n">3</div><h3>Devolvemos limpinho</h3><p>Seu carro volta lavado e você nem precisou sair.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="avaliacoes">
+    <div class="wrap">
+      <p class="eyebrow">Avaliações</p>
+      <h2>Nota 4,9 no Google</h2>
+      <div class="reviews">
+        <div class="rv"><div class="s">★★★★★</div><p>“Serviço muito bom. Não somente pela limpeza e cuidados em si, mas pela atenção e por facilitar a vida buscando e entregando o veículo ali nas proximidades.”</p><small>Cliente · Google</small></div>
+        <div class="rv"><div class="s">★★★★★</div><p>“O profissionalismo é evidente e, com o passar do tempo, fica cada vez mais perceptível o quanto estão evoluindo.”</p><small>Cliente · Google</small></div>
+        <div class="rv"><div class="s">★★★★★</div><p>“Atendimento excelente, Natália foi muito prestativa, excelente serviço, volto sempre e recomendo a todos.”</p><small>Cliente · Google</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visite" style="padding-top:0">
+    <div class="wrap visit">
+      <div>
+        <p class="eyebrow">Visite</p>
+        <h2>No Nossa Senhora Aparecida</h2>
+        <div class="info">
+          <dl>
+            <dt>Endereço</dt><dd>R. Artur Gonçalves Dias, 1799 — Nossa Sra. Aparecida, Uberlândia/MG</dd>
+            <dt>Seg a sáb</dt><dd>8h30 às 18h</dd>
+            <dt>WhatsApp</dt><dd><a href="https://wa.me/5534996856137" target="_blank" rel="noopener">(34) 99685-6137</a></dd>
+          </dl>
+        </div>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" title="Mapa do Uber Blitz Lava Jato" src="https://maps.google.com/maps?q=-18.9047108,-48.2617648&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="final">
+        <h2>Bora deixar a gente buscar?</h2>
+        <p>Chame no WhatsApp e combine a busca do seu carro.</p>
+        <div class="cta-row"><a class="btn" style="background:#fff;color:#2b2b2b" href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Uber%20Blitz%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Uber Blitz Lava Jato · Nossa Sra. Aparecida · Uberlândia/MG · <a href="https://wa.me/5534996856137" target="_blank" rel="noopener">WhatsApp (34) 99685-6137</a></footer>
+
+<a class="float" href="https://wa.me/5534996856137?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Uber%20Blitz%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.9-1.8-6 0-5.9 4.9-10.7 11-10.7s11 4.8 11 10.7-4.9 10.8-11 10.8zm6-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+</body>
+</html>
